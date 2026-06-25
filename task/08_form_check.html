@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            padding: 20px;
+        }
+        input{
+            margin: 10PX;
+        }
+        span{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="container">
+        <input type="text" id="name" onfocus="check()">
+        <span id="span1">*required</span><br>
+
+        <input type="tel" id="mob" onfocus="check()">
+        <span id="span2">*required</span>
+    </div>
+
+    <script>
+
+        let name = document.getElementById("name");
+        let mobile = document.getElementById("mob");
+        let div = document.querySelector(".container");
+        let span1 = document.querySelector("#span1");
+        let span2 = document.getElementById("span2");
+
+        span1.style.opacity= "0";
+        span2.style.opacity ="0";
+
+        // function check(){
+        //     if(name.value.trim() == ""){
+        //         span1.style.opacity = "1";
+        //     }else{
+        //         span1.style.opacity="0";
+        //     }
+
+        //     if(mobile.value.trim() == ""){
+        //         span2.style.opacity = "1";
+        //     }else{
+        //         span2.style.opacity="0";
+        //     }
+        // }
+
+        function check() {
+
+    if(name.value.trim() == ""){
+        span1.style.opacity = "1";
+    }else{
+        span1.style.opacity = "0";
+    }
+
+    if(mobile.value.trim() == ""){
+        span2.style.opacity = "1";
+    }else{
+        span2.style.opacity = "0";
+    }
+
+}   
+    </script>
+</body>
+</html>

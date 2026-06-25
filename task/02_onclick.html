@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <div class="container">
+     <button onclick="create()">
+        create the hello
+    </button>
+   </div>
+
+    <script>
+        let div = document.querySelector(".container");
+        let but = document.querySelector("button");
+        let ele = document.createElement("h1");
+        
+       function create(){
+            
+            ele.innerHTML="hello";
+            
+            div.append(ele);
+        }
+        
+    </script>
+</body>
+</html>

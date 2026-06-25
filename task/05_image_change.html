@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* .img{
+            height: 200px;
+            width: 200px;
+            border: 2px solid black;
+            margin: 10px; */
+        
+        img{
+            height: 200px;
+            width: 200px;
+        }
+    </style>
+</head>
+<body>
+    <div class="img" id="img1">
+        <img src="" alt="" id="im">
+    </div><br>
+    <button id="b1" onclick="but1()">genrate</button>
+
+    <div class="img" id="img2">
+        <img src="https://tse3.mm.bing.net/th/id/OIP.60nlpatndA3ytb7Y3bFT3gHaEK?pid=Api&P=0&h=180" alt="" id="im2">
+    </div><br>
+    <button id="b2" onclick="but2()">change</button>
+
+    <div class="img" id="img3"></div><br>
+    <button id="b3">genrate and also change</button>
+
+    <script>
+        
+        function but1(){
+            let img = document.getElementById('im');
+            if(img.src=="https://tse3.mm.bing.net/th/id/OIP.60nlpatndA3ytb7Y3bFT3gHaEK?pid=Api&P=0&h=180"){
+                img.src = ""
+            }else{
+                img.src="https://tse3.mm.bing.net/th/id/OIP.60nlpatndA3ytb7Y3bFT3gHaEK?pid=Api&P=0&h=180";
+            }
+            // img.style.height="200px";
+            // img.style.width="200px";
+        }
+
+        function but2(){
+            let img = document.getElementById("im2");
+            if(img.src == "https://tse3.mm.bing.net/th/id/OIP.60nlpatndA3ytb7Y3bFT3gHaEK?pid=Api&P=0&h=180"){
+                img.src="https://tse2.mm.bing.net/th/id/OIP.LxbeKKIiDLRxgEkd0BsHTAHaEo?pid=Api&P=0&h=180";}
+            // }else if(img.src=="https://tse3.mm.bing.net/th/id/OIP.60nlpatndA3ytb7Y3bFT3gHaEK?pid=Api&P=0&h=180" || img.src=="https://tse2.mm.bing.net/th/id/OIP.LxbeKKIiDLRxgEkd0BsHTAHaEo?pid=Api&P=0&h=180"){
+            //     img.src="https://tse2.mm.bing.net/th/id/OIP.X4XxvqYxsq5TAfWelPmJ2QHaEK?pid=Api&P=0&h=180";
+                
+            // }
+            else{
+                img.src="https://tse3.mm.bing.net/th/id/OIP.60nlpatndA3ytb7Y3bFT3gHaEK?pid=Api&P=0&h=180";
+            }
+        }
+    </script>
+</body>
+</html> 

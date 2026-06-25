@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <h1 id="price">200</h1>
+    <input type="number" id="qnt">
+    <button onclick="check()">calculate price</button>
+    <h2></h2>
+
+    <script>
+
+        let h2 = document.querySelector("h2");
+        let h1 = document.getElementById("price");
+
+        function check(){
+            let price = document.getElementById("price").innerHTML;
+            let qnt = document.getElementById("qnt").value;
+
+            h1.innerHTML = price*qnt;
+           
+
+        }
+        // let quentity = document.querySelect`or("#qnt").value;
+        // let but = document.querySelector("button");
+
+        // function cal(){
+            
+        //     let h2 = document.querySelector("h2");
+
+        //     h2.innerText = price.innerText * quentity;
+
+        // }
+
+        
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" value="100" id="value">
+    <select name="" id="currency" onchange="change()">
+        <option value="INR">INDIAN</option>
+        <option value="dollar">DOLLAR</option>
+        
+    </select>
+
+    <script>
+        let price = document.getElementById("value");
+        let usa = 86;
+       
+
+        function change(){
+             let currency = document.getElementById("currency").value;
+            if(currency == "dollar"){
+                price.value = price.value/usa;
+            }
+        }
+    </script>
+</body>
+</html>
